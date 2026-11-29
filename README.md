@@ -37,20 +37,26 @@ diyetisyen talepleri tek ekrandan onaylıyor ve herkes e-postayla bilgilendirili
 
 ![Diyetisyen randevu sistemi ana sayfa](gorseller/diyetisyen/01-anasayfa.png)
 
+**Üniversite hesabıyla giriş**
+- Kayıt formu yok: öğrenci (`@ogr.ahievran.edu.tr`) ve personel (`@ahievran.edu.tr`) üniversite e-postası ve şifresiyle girer
+- Şifreyi üniversitenin kimlik doğrulama web servisi doğrular; sistem kullanıcı şifresi saklamaz, şifre sıfırlama üniversitenin hesap sayfasına yönlenir
+- Hesap ilk başarılı girişte kendiliğinden açılır; üniversiteden ayrılan kişi giriş yapamaz
+
 **Danışan tarafı**
-- Yalnızca `@ahievran.edu.tr` uzantılı kurumsal e-posta ile kayıt ve giriş
 - Boş saatleri anlık gösteren takvim; aynı saate iki randevu alınamaz
 - Geçmiş ve gelecek randevuları görme, iptal etme; iptal edilen saat anında başkasına açılır
-- KVKK aydınlatma metni ve açık rıza onayı
+- KVKK aydınlatma metni ve açık rıza kaydı
 
 **Diyetisyen ve yönetici paneli**
-- Ay görünümlü müsaitlik takvimi; günlük ya da haftalık çalışma düzeni
+- Tek ekranda ay görünümlü müsaitlik takvimi; günlük, haftalık ya da iki haftada bir tekrarlayan çalışma düzeni
 - İzin ve kurum tatili girişi; etkilenen randevular gerekçesiyle iptal edilir, danışana haber verilir
 - Randevuyu onaylama, reddetme, "gerçekleşti" ya da "gelmedi" olarak işaretleme
 - Günlük program ekranı ve kullanım istatistikleri
+- Bildirim e-postaları kuyrukla arka planda gönderilir, panel beklemez
 
 **Güvenlik**
-- Sağlıkla ilgili alanlar veritabanında şifreli saklanır
+- Giriş denemelerine hız sınırı (kaba kuvvet koruması)
+- Sağlıkla ilgili alanlar ve kuyruktaki bildirimler şifreli saklanır
 - OWASP başlıklarına göre güvenlik denetimi yapıldı, bulunan açıklar kapatıldı
 
 <p align="center">
@@ -166,6 +172,7 @@ yazılımcıya ihtiyaç duymadan kendi panelinden güncelliyor.
 | Sunucu tarafı | PHP 8.3, Laravel 12 | Node.js, Express 5 |
 | Yönetim paneli | Filament 3 | Projeye özel panel, CKEditor |
 | Arayüz | Livewire 3, Tailwind CSS 4 | HTML, CSS, JavaScript |
+| Kimlik doğrulama | Üniversitenin kimlik doğrulama web servisi | Projeye özel (JWT, bcrypt) |
 | Veritabanı | MySQL | MySQL 8 |
 | Test | PHPUnit | |
 | Yayın ortamı | Üniversite sunucusu (Windows, Apache) | Üniversite sunucusu |
