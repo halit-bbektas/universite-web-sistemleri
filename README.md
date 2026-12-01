@@ -197,6 +197,6 @@ systems belong to the institution.
 <p align="center">
   <b>Halit Büyükbektaş</b> · Bilgisayar Mühendisliği, Kırşehir Ahi Evran Üniversitesi<br>
   <a href="https://github.com/halit-bbektas">GitHub</a> ·
-  <a href="https://www.linkedin.com/in/halit-b%C3%BCy%C3%BCkbekta%C5%9F-632585353">LinkedIn</a> ·
+  <a href="https://www.linkedin.com/in/halitbuyukbektas">LinkedIn</a> ·
   <a href="mailto:halitbektas1340@gmail.com">E-posta</a>
 </p>
